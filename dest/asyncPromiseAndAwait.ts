@@ -1,0 +1,1 @@
+///https://medium.com/@weidagang/having-fun-with-typescript-promises-async-await-242618effcda
