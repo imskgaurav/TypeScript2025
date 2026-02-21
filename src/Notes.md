@@ -6,5 +6,8 @@
 3. Re-Declaration 
 4.Re-assigment /Re-initailsed 
 5. Hoisting 
+// npx ts-node StringTest1.ts
+
+
 
 
